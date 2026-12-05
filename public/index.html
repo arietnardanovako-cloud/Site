@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ky">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Охра — классиканын репродукциялары</title>
+  <meta name="description" content="Улуу чеберлердин сүрөттөрүнүн кенепке басылган репродукциялары. Бишкек боюнча жеткирүү.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400&family=PT+Sans:wght@400;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap">
+    <nav class="nav">
+      <a href="#catalog">Каталог</a>
+      <a href="#how">Кантип сатып алуу</a>
+      <a href="#studio">Устакана</a>
+    </nav>
+    <a href="#" class="logo">ОХРА</a>
+    <div class="header-right">
+      <a href="tel:+996000000000">+996 [ТЕЛЕФОН]</a>
+      <button class="cart" type="button">Себет · <span id="cart-count">0</span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="wrap hero">
+    <div class="hero-text">
+      <div class="eyebrow">Кенепке басылган репродукциялар</div>
+      <h1>Улуу чеберлердин сүрөттөрү — <em>сиздин үйүңүздө</em></h1>
+      <p>Айвазовскийден ван Гогго чейин: сапаттуу кенепке басылып, рамкага салынып, Бишкек боюнча эшигиңизге чейин жеткирилет.</p>
+      <div class="buttons">
+        <a href="#catalog" class="btn">Каталогду ачуу</a>
+        <a href="#how" class="link-btn">Кантип иштейбиз</a>
+      </div>
+    </div>
+    <div class="collage">
+      <img class="c-a" src="images/vereshchagin-kyrgyz-hunter.jpg" alt="Василий Верещагин, «Шумкар менен бай кыргыз мергенчи»">
+      <img class="c-b" src="images/monet-impression.jpg" alt="Клод Моне, «Таасир. Күндүн чыгышы»">
+      <img class="c-c" src="images/van-gogh-sunflowers.jpg" alt="Винсент ван Гог, «Күн карамалар»">
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap">
+      <span>Айвазовский</span><span class="star">✦</span><span>Куинджи</span><span class="star">✦</span><span>Левитан</span><span class="star">✦</span><span>Шишкин</span><span class="star">✦</span><span>Моне</span><span class="star">✦</span><span>ван Гог</span><span class="star">✦</span><span>Верещагин</span>
+    </div>
+  </div>
+
+  <section id="catalog" class="wrap catalog">
+    <div class="section-head">
+      <h2>Каталог</h2>
+      <div class="filters">
+        <button type="button" class="active" data-filter="all" aria-pressed="true">Баары</button>
+        <button type="button" data-filter="landscape" aria-pressed="false">Пейзаж</button>
+        <button type="button" data-filter="sea" aria-pressed="false">Деңиз</button>
+        <button type="button" data-filter="still" aria-pressed="false">Натюрморт</button>
+      </div>
+    </div>
+
+    <div class="grid">
+      <article class="card" data-cat="sea">
+        <img src="images/aivazovsky-ninth-wave.jpg" alt="Иван Айвазовский, «Тогузунчу толкун»" loading="lazy">
+        <div class="card-row"><h3>Тогузунчу толкун</h3><div class="price">20 000 сом</div></div>
+        <div class="card-row meta"><span>И. Айвазовский · 75×50 см</span><button class="buy" type="button">Сатып алуу →</button></div>
+      </article>
+      <article class="card" data-cat="still">
+        <img src="images/van-gogh-sunflowers.jpg" alt="Винсент ван Гог, «Күн карамалар»" loading="lazy">
+        <div class="card-row"><h3>Күн карамалар</h3><div class="price">18 000 сом</div></div>
+        <div class="card-row meta"><span>В. ван Гог · 50×64 см</span><button class="buy" type="button">Сатып алуу →</button></div>
+      </article>
+      <article class="card" data-cat="landscape">
+        <img src="images/kuindzhi-elbrus.jpg" alt="Архип Куинджи, «Эльбрус. Айлуу түн»" loading="lazy">
+        <div class="card-row"><h3>Эльбрус. Айлуу түн</h3><div class="price">14 500 сом</div></div>
+        <div class="card-row meta"><span>А. Куинджи · 60×40 см</span><button class="buy" type="button">Сатып алуу →</button></div>
+      </article>
+      <article class="card" data-cat="landscape">
+        <img src="images/levitan-golden-autumn.jpg" alt="Исаак Левитан, «Алтын күз»" loading="lazy">
+        <div class="card-row"><h3>Алтын күз</h3><div class="price">15 000 сом</div></div>
+        <div class="card-row meta"><span>И. Левитан · 60×50 см</span><button class="buy" type="button">Сатып алуу →</button></div>
+      </article>
+      <article class="card" data-cat="sea">
+        <img src="images/monet-impression.jpg" alt="Клод Моне, «Таасир. Күндүн чыгышы»" loading="lazy">
+        <div class="card-row"><h3>Таасир. Күндүн чыгышы</h3><div class="price">16 500 сом</div></div>
+        <div class="card-row meta"><span>К. Моне · 60×46 см</span><button class="buy" type="button">Сатып алуу →</button></div>
+      </article>
+      <article class="card" data-cat="landscape">
+        <img src="images/shishkin-pine-forest.jpg" alt="Иван Шишкин, «Карагай токоюндагы таң»" loading="lazy">
+        <div class="card-row"><h3>Карагай токоюндагы таң</h3><div class="price">19 000 сом</div></div>
+        <div class="card-row meta"><span>И. Шишкин · 70×48 см</span><button class="buy" type="button">Сатып алуу →</button></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="how" class="how">
+    <div class="wrap">
+      <h2>Кантип сатып алуу</h2>
+      <ol class="steps">
+        <li><span class="num">01</span><h3>Сүрөттү тандаңыз</h3><p>Каталогдон жаккан сүрөттү тандап, «Сатып алуу» баскычын басыңыз.</p></li>
+        <li><span class="num">02</span><h3>Өлчөм жана рамка</h3><p>Биз сиз менен байланышып, өлчөмүн жана рамкасын чогуу тандайбыз.</p></li>
+        <li><span class="num">03</span><h3>Жеткирүү</h3><p>Даяр сүрөттү Бишкек боюнча эшигиңизге чейин жеткиребиз.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="feature">
+    <div class="wrap">
+      <div class="feature-text">
+        <div class="eyebrow">Жаңы топтом</div>
+        <h2>Куинджинин жарыгы</h2>
+        <p>Архип Куинджинин түнкү жана кечки пейзаждары — жарык менен түскө толгон сүрөттөр.</p>
+        <a href="#catalog" class="btn">Топтомду көрүү</a>
+      </div>
+      <img src="images/kuindzhi-red-sunset.jpg" alt="Архип Куинджи, «Кызыл күн батышы»" loading="lazy">
+    </div>
+  </section>
+
+  <section id="studio" class="wrap studio">
+    <img src="images/vermeer-art-of-painting.jpg" alt="Ян Вермеер, «Сүрөт искусствосу»" loading="lazy">
+    <div class="studio-text">
+      <div class="eyebrow">Устакана</div>
+      <h2>Биздин устакана</h2>
+      <p>Ар бир репродукцияны сапаттуу кенепке басып, жыгач алкакка тартабыз. Рамканы сүрөткө ылайыктап тандайбыз жана колго жасайбыз.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <a href="#" class="logo">ОХРА</a>
+    <div class="footer-info">
+      <a href="tel:+996000000000">+996 [ТЕЛЕФОН]</a>
+      <span>[ДАРЕК]</span>
+      <span>[ИШ УБАКТЫСЫ]</span>
+      <a href="#" rel="noopener noreferrer" target="_blank">Instagram</a>
+    </div>
+  </div>
+  <div class="wrap credit">Сүрөттөр: Wikimedia Commons, коомдук менчик (public domain)</div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
